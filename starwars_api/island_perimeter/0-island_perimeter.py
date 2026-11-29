@@ -1,5 +1,5 @@
 #!/usr/bin/python3
-"""Island Perimeter module."""
+"""Island Perimeter Question"""
 
 
 def island_perimeter(grid):
